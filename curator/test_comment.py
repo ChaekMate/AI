@@ -1,4 +1,4 @@
-# AI/ai/curator/test_comment.py
+# AI/curator/test_comment.py
 from gemini_service import CuratorAIService
 from dotenv import load_dotenv
 
