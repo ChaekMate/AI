@@ -7,7 +7,7 @@ print("=== AI Curator 진단 ===\n")
 # 1. 경로 확인
 backend_root = Path.cwd()
 project_root = backend_root.parent
-ai_curator_path = project_root / "ai" / "curator"
+ai_curator_path = project_root / "curator"
 
 print(f"1. 경로 확인:")
 print(f"   Backend: {backend_root}")
